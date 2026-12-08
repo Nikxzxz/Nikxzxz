@@ -1,4 +1,4 @@
-# Hi, Im Nikolas 👋
+# Hi, I'm Nikolas 👋
 
 ### 👤 Who I Am
 A Computing student working toward a **QQI Level 5** award, preparing for **BSc (Hons) Cybersecurity and IT Forensics** at the **University of Limerick (UL)**.
